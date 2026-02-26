@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/login_graph"
+    app:startDestination="@id/loginAccessFragment">
+
+    <fragment
+        android:id="@+id/loginAccessFragment"
+        android:name="com.example.proyectofinal.Login.LoginAccessFragment"
+        android:label="LoginAccessFragment" >
+
+        <action
+            android:id="@+id/action_loginAccessFragment_to_loginQrAccessFragment"
+            app:destination="@id/loginQrAccessFragment" />
+        <action
+            android:id="@+id/action_loginAccessFragment_to_loginSecundaryFragment"
+            app:destination="@id/loginSecundaryFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/loginQrAccessFragment"
+        android:name="com.example.proyectofinal.Login.LoginQrAccessFragment"
+        android:label="fragment_login_qr_access"
+        tools:layout="@layout/fragment_login_qr_access" />
+    <fragment
+        android:id="@+id/loginSecundaryFragment"
+        android:name="com.example.proyectofinal.Login.LoginSecundaryFragment"
+        android:label="fragment_login_secundary"
+        tools:layout="@layout/fragment_login_secundary" >
+        <argument
+            android:name="dni"
+            app:argType="string"
+            android:defaultValue='' />
+    </fragment>
+</navigation>
